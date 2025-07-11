@@ -1,0 +1,7 @@
+{
+    "name": "Claude Code",
+    "workspaceFolder": "/workspace",
+    "remoteUser": "bun",
+    "dockerComposeFile": "docker-compose.yaml",
+    "service": "claude-code"
+}
